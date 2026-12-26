@@ -1,5 +1,18 @@
 {
   "schemaVersion": 2,
   "packageName": "com.quemira.tv",
-  "posts": []
+  "posts": [
+    {
+      "versionName": "0.1.1",
+      "versionCode": 100002,
+      "minSdk": 33,
+      "size": 183131518,
+      "date": "2026-12-26",
+      "summary": "Nuevo historial de actualizaciones, opciones para vincular perfiles y recuperación del PIN parental.",
+      "notes": "Actualizaciones\nConsulta la versión instalada y el historial. Pulsa OK para leer las novedades o derecha para actualizar desde la tarjeta más reciente.\n\nCuentas\nSi la cuenta ya tiene datos, revisa el resumen por perfil antes de cancelar, borrar los datos locales o vincularlos.\n\nControl parental\nConsulta para qué sirve el PIN y accede a las opciones para cambiarlo o recuperarlo desde Ajustes de cuenta.",
+      "important": false,
+      "url": "https://github.com/Maicol000/qm-updates/releases/download/v0.1.1/QueMiraTV-0.1.1.apk",
+      "sha256": "58628a4db2341adfd0e343cb6c5d6020b7cc9b098b8b688b6c135eaf65e5e1c0"
+    }
+  ]
 }
