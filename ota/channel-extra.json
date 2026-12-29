@@ -3,6 +3,23 @@
   "packageName": "com.quemira.tv",
   "posts": [
     {
+      "versionName": "0.1.2",
+      "versionCode": 100047,
+      "minSdk": 33,
+      "size": 178219745,
+      "date": "2026-12-29",
+      "summary": "Tres notificaciones visibles, portadas precargadas y novedades de tu versión disponibles sin conexión.",
+      "notes": "Novedades de cada versión\nLa versión instalada incluye una tarjeta con su portada y notas, disponible sin conexión. Al instalar una actualización recibida por notificación, la tarjeta pasa a «Ya instalada» y no vuelve a ofrecer esa descarga.\n\nNotificaciones más compactas\nTres tarjetas completas en el panel, título más pequeño y tiempo sobre la portada. Las imágenes se precargan en segundo plano y se reutilizan al abrir las notificaciones.\n\nSuscripciones en el inicio del TV\nEl segundo texto muestra el episodio publicado y el último que has visto, usando el campo que interpreta el launcher de Google TV.\n\nPortadas del panel de programas\nLas portadas verticales tienen fondo opaco para evitar que otra imagen se vea detrás durante el carrusel.\n\nActualizaciones con portada\nLa publicación incorpora la ilustración elegida, notas completas y un acceso a la ficha de la película que inspira su portada.\n\nTambién incluye las mejoras de cuenta, perfiles, diagnóstico, comandos y narración desarrolladas desde la publicación anterior. Esta entrega conserva el paquete, la firma y los datos de Qué Mira TV.",
+      "important": false,
+      "url": "https://github.com/Maicol000/qm-updates/releases/download/v0.1.2/QueMiraTV-0.1.2.apk",
+      "sha256": "65815d902c0ff4cba2eba5030112279e90f6765bec2958e3548e213000c8357f",
+      "cover": "https://raw.githubusercontent.com/Maicol000/qm-updates/main/artwork/0.1.2.png",
+      "movieTitle": "Ray Gunn",
+      "movieId": "",
+      "movieType": "0",
+      "movieRecommendation": "Un misterio retrofuturista que vale la pena."
+    },
+    {
       "versionName": "0.1.1",
       "versionCode": 100002,
       "minSdk": 33,
